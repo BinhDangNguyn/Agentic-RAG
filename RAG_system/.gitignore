@@ -1,0 +1,10 @@
+# Ignore the .env file, which contains secret keys
+.env
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore IDE-specific files
+.idea/
+.vscode/

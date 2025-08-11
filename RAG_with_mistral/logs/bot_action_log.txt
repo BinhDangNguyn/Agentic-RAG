@@ -1,0 +1,295 @@
+{"timestamp": "2025-07-18 11:06:20", "customer_id": "475733634", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:06:24", "customer_id": "475733634", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 11:06:24", "customer_id": "475733634", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 11:06:24", "customer_id": "475733634", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 11:08:24", "customer_id": "8868654", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:08:28", "customer_id": "8868654", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 11:08:28", "customer_id": "8868654", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 11:08:28", "customer_id": "8868654", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 11:08:43", "customer_id": "8868654", "action_type": "action_selected", "details": {"action_name": "record_version_and_provide_schedule"}}
+{"timestamp": "2025-07-18 11:08:46", "customer_id": "8868654", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "cho e chọn lớp 2019"}}
+{"timestamp": "2025-07-18 11:08:46", "customer_id": "8868654", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "2019"}}
+{"timestamp": "2025-07-18 11:08:46", "customer_id": "8868654", "action_type": "version_selected", "details": {"version": "2019"}}
+{"timestamp": "2025-07-18 11:08:46", "customer_id": "8868654", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 11:15:18", "customer_id": "8868654", "action_type": "action_selected", "details": {"action_name": "record_class_choice"}}
+{"timestamp": "2025-07-18 11:15:51", "customer_id": "63464364364", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:15:57", "customer_id": "63464364364", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 11:15:57", "customer_id": "63464364364", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 11:15:57", "customer_id": "63464364364", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 11:17:11", "customer_id": "767086087", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:17:14", "customer_id": "767086087", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "hi"}}
+{"timestamp": "2025-07-18 11:17:14", "customer_id": "767086087", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 11:17:14", "customer_id": "767086087", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 11:17:22", "customer_id": "767086087", "action_type": "action_selected", "details": {"action_name": "record_version_and_provide_schedule"}}
+{"timestamp": "2025-07-18 11:17:26", "customer_id": "767086087", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "365"}}
+{"timestamp": "2025-07-18 11:17:26", "customer_id": "767086087", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "365"}}
+{"timestamp": "2025-07-18 11:17:26", "customer_id": "767086087", "action_type": "version_selected", "details": {"version": "365"}}
+{"timestamp": "2025-07-18 11:17:26", "customer_id": "767086087", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 11:21:20", "customer_id": "553232523", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:21:24", "customer_id": "553232523", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 11:21:24", "customer_id": "553232523", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 11:21:24", "customer_id": "553232523", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 11:21:31", "customer_id": "553232523", "action_type": "action_selected", "details": {"action_name": "record_version_and_provide_schedule"}}
+{"timestamp": "2025-07-18 11:21:35", "customer_id": "553232523", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "2019"}}
+{"timestamp": "2025-07-18 11:21:35", "customer_id": "553232523", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "2019"}}
+{"timestamp": "2025-07-18 11:21:35", "customer_id": "553232523", "action_type": "version_selected", "details": {"version": "2019"}}
+{"timestamp": "2025-07-18 11:21:35", "customer_id": "553232523", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 11:26:25", "customer_id": "553232523", "action_type": "action_selected", "details": {"action_name": "record_class_choice"}}
+{"timestamp": "2025-07-18 11:26:42", "customer_id": "65363563", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:27:16", "customer_id": "23525325", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:28:04", "customer_id": "6463643643", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:28:55", "customer_id": "63446364", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:29:04", "customer_id": "63446364", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 11:29:04", "customer_id": "63446364", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 11:29:04", "customer_id": "63446364", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 11:29:12", "customer_id": "63446364", "action_type": "action_selected", "details": {"action_name": "record_version_and_provide_schedule"}}
+{"timestamp": "2025-07-18 11:29:15", "customer_id": "63446364", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "2019"}}
+{"timestamp": "2025-07-18 11:29:15", "customer_id": "63446364", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "2019"}}
+{"timestamp": "2025-07-18 11:29:15", "customer_id": "63446364", "action_type": "version_selected", "details": {"version": "2019"}}
+{"timestamp": "2025-07-18 11:29:15", "customer_id": "63446364", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 11:33:52", "customer_id": "9847398", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:33:55", "customer_id": "9847398", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 11:33:55", "customer_id": "9847398", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 11:33:55", "customer_id": "9847398", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 11:34:06", "customer_id": "9847398", "action_type": "action_selected", "details": {"action_name": "record_version_and_provide_schedule"}}
+{"timestamp": "2025-07-18 11:34:10", "customer_id": "9847398", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "2019"}}
+{"timestamp": "2025-07-18 11:34:10", "customer_id": "9847398", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "2019"}}
+{"timestamp": "2025-07-18 11:34:10", "customer_id": "9847398", "action_type": "version_selected", "details": {"version": "2019"}}
+{"timestamp": "2025-07-18 11:34:10", "customer_id": "9847398", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 11:39:26", "customer_id": "9847398", "action_type": "action_selected", "details": {"action_name": "record_class_choice"}}
+{"timestamp": "2025-07-18 11:39:37", "customer_id": "9070932", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:39:43", "customer_id": "9070932", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 11:39:43", "customer_id": "9070932", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 11:39:43", "customer_id": "9070932", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 11:46:19", "customer_id": "7634063", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:46:24", "customer_id": "7634063", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 11:46:24", "customer_id": "7634063", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 11:46:24", "customer_id": "7634063", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 11:46:31", "customer_id": "7634063", "action_type": "action_selected", "details": {"action_name": "record_version_and_provide_schedule"}}
+{"timestamp": "2025-07-18 11:46:34", "customer_id": "7634063", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "365"}}
+{"timestamp": "2025-07-18 11:46:35", "customer_id": "7634063", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "365"}}
+{"timestamp": "2025-07-18 11:46:35", "customer_id": "7634063", "action_type": "version_selected", "details": {"version": "365"}}
+{"timestamp": "2025-07-18 11:46:35", "customer_id": "7634063", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 11:46:47", "customer_id": "7634063", "action_type": "action_selected", "details": {"action_name": "record_class_choice"}}
+{"timestamp": "2025-07-18 11:51:29", "customer_id": "09938325", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 11:51:32", "customer_id": "09938325", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 11:51:32", "customer_id": "09938325", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 11:51:32", "customer_id": "09938325", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 11:51:39", "customer_id": "09938325", "action_type": "action_selected", "details": {"action_name": "record_version_and_provide_schedule"}}
+{"timestamp": "2025-07-18 11:51:42", "customer_id": "09938325", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "2019"}}
+{"timestamp": "2025-07-18 11:51:42", "customer_id": "09938325", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "2019"}}
+{"timestamp": "2025-07-18 11:51:42", "customer_id": "09938325", "action_type": "version_selected", "details": {"version": "2019"}}
+{"timestamp": "2025-07-18 11:51:42", "customer_id": "09938325", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 12:44:17", "customer_id": "7357733", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 12:44:18", "customer_id": "7357733", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 12:44:18", "customer_id": "7357733", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 12:44:18", "customer_id": "7357733", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 12:44:18", "customer_id": "7357733", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 12:45:39", "customer_id": "4633343", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 12:45:40", "customer_id": "4633343", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 12:45:40", "customer_id": "4633343", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 12:45:40", "customer_id": "4633343", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 12:45:40", "customer_id": "4633343", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 12:48:57", "customer_id": "Hi", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 12:48:57", "customer_id": "Hi", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 12:48:57", "customer_id": "Hi", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 12:48:57", "customer_id": "Hi", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 12:48:57", "customer_id": "Hi", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 12:50:35", "customer_id": "53253", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 12:50:35", "customer_id": "53253", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 12:50:35", "customer_id": "53253", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 12:50:35", "customer_id": "53253", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 12:50:36", "customer_id": "53253", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 12:56:33", "customer_id": "553235", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 12:56:33", "customer_id": "553235", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 12:56:33", "customer_id": "553235", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 12:56:34", "customer_id": "553235", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 12:56:34", "customer_id": "553235", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 12:56:43", "customer_id": "553235", "action_type": "llm_intent_recognition", "details": {"intent": "select_mos_version", "confidence": 0.95, "entities": {"version": "365"}}}
+{"timestamp": "2025-07-18 12:56:43", "customer_id": "553235", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 12:56:43", "customer_id": "553235", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "365"}}
+{"timestamp": "2025-07-18 12:56:43", "customer_id": "553235", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "365"}}
+{"timestamp": "2025-07-18 12:56:43", "customer_id": "553235", "action_type": "version_selected", "details": {"version": "365"}}
+{"timestamp": "2025-07-18 12:56:43", "customer_id": "553235", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 13:07:54", "customer_id": "655554", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 13:07:55", "customer_id": "655554", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:07:55", "customer_id": "655554", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "hi"}}
+{"timestamp": "2025-07-18 13:07:55", "customer_id": "655554", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 13:07:55", "customer_id": "655554", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 13:08:03", "customer_id": "655554", "action_type": "llm_intent_recognition", "details": {"intent": "select_mos_version", "confidence": 0.8, "entities": {"version": "2019"}}}
+{"timestamp": "2025-07-18 13:08:04", "customer_id": "655554", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:08:04", "customer_id": "655554", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "2019"}}
+{"timestamp": "2025-07-18 13:08:04", "customer_id": "655554", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "2019"}}
+{"timestamp": "2025-07-18 13:08:04", "customer_id": "655554", "action_type": "version_selected", "details": {"version": "2019"}}
+{"timestamp": "2025-07-18 13:08:04", "customer_id": "655554", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 13:08:23", "customer_id": "655554", "action_type": "llm_intent_recognition", "details": {"intent": "select_class", "confidence": 0.95, "entities": {"class_code": "80A"}}}
+{"timestamp": "2025-07-18 13:08:23", "customer_id": "655554", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:08:23", "customer_id": "655554", "action_type": "action_handler_start", "details": {"action": "record_class_choice", "user_input": "80A"}}
+{"timestamp": "2025-07-18 13:08:23", "customer_id": "655554", "action_type": "flag_updated", "details": {"flag_name": "step_6_class_choice", "new_value": "80A"}}
+{"timestamp": "2025-07-18 13:08:23", "customer_id": "655554", "action_type": "class_selected", "details": {"class": "80A"}}
+{"timestamp": "2025-07-18 13:08:36", "customer_id": "655554", "action_type": "llm_intent_recognition", "details": {"intent": "ask_subjects", "confidence": 0.95, "entities": {"subjects": ["Word", "Excel"]}}}
+{"timestamp": "2025-07-18 13:08:36", "customer_id": "655554", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:08:36", "customer_id": "655554", "action_type": "action_handler_start", "details": {"action": "ask_which_subjects", "user_input": ["Word", "Excel"]}}
+{"timestamp": "2025-07-18 13:10:12", "customer_id": "63643", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 13:10:13", "customer_id": "63643", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:10:13", "customer_id": "63643", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "hi"}}
+{"timestamp": "2025-07-18 13:10:13", "customer_id": "63643", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 13:10:13", "customer_id": "63643", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 13:10:22", "customer_id": "63643", "action_type": "llm_intent_recognition", "details": {"intent": "select_mos_version", "confidence": 0.8, "entities": {"version": "2019"}}}
+{"timestamp": "2025-07-18 13:10:22", "customer_id": "63643", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:10:22", "customer_id": "63643", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "2019"}}
+{"timestamp": "2025-07-18 13:10:22", "customer_id": "63643", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "2019"}}
+{"timestamp": "2025-07-18 13:10:22", "customer_id": "63643", "action_type": "version_selected", "details": {"version": "2019"}}
+{"timestamp": "2025-07-18 13:10:22", "customer_id": "63643", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 13:10:36", "customer_id": "63643", "action_type": "llm_intent_recognition", "details": {"intent": "select_class", "confidence": 0.95, "entities": {"class_code": "80D"}}}
+{"timestamp": "2025-07-18 13:10:37", "customer_id": "63643", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:10:37", "customer_id": "63643", "action_type": "action_handler_start", "details": {"action": "record_class_choice", "user_input": "80D"}}
+{"timestamp": "2025-07-18 13:10:37", "customer_id": "63643", "action_type": "flag_updated", "details": {"flag_name": "step_6_class_choice", "new_value": "80D"}}
+{"timestamp": "2025-07-18 13:10:37", "customer_id": "63643", "action_type": "class_selected", "details": {"class": "80D"}}
+{"timestamp": "2025-07-18 13:10:48", "customer_id": "63643", "action_type": "llm_intent_recognition", "details": {"intent": "ask_subjects", "confidence": 0.95, "entities": {"subjects": ["Word", "Excel"]}}}
+{"timestamp": "2025-07-18 13:10:49", "customer_id": "63643", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:10:49", "customer_id": "63643", "action_type": "action_handler_start", "details": {"action": "ask_which_subjects", "user_input": "Word, Excel"}}
+{"timestamp": "2025-07-18 13:10:49", "customer_id": "63643", "action_type": "flag_updated", "details": {"flag_name": "step_7_subjects_registered", "new_value": "Word, Excel"}}
+{"timestamp": "2025-07-18 13:10:49", "customer_id": "63643", "action_type": "subjects_registered", "details": {"subjects": "Word, Excel"}}
+{"timestamp": "2025-07-18 13:11:11", "customer_id": "63643", "action_type": "llm_intent_recognition", "details": {"intent": "complete_registration", "confidence": 0.95, "entities": {"select_class": "80D"}}}
+{"timestamp": "2025-07-18 13:11:11", "customer_id": "63643", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:11:11", "customer_id": "63643", "action_type": "flag_updated", "details": {"flag_name": "step_12_confirmation_sent", "new_value": "confirmed"}}
+{"timestamp": "2025-07-18 13:11:11", "customer_id": "63643", "action_type": "flag_updated", "details": {"flag_name": "purchase_status", "new_value": "COMPLETED"}}
+{"timestamp": "2025-07-18 13:11:28", "customer_id": "63643", "action_type": "llm_intent_recognition", "details": {"intent": "complete_registration", "confidence": 0.95, "entities": {"select_class": "80D"}}}
+{"timestamp": "2025-07-18 13:11:28", "customer_id": "63643", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:11:28", "customer_id": "63643", "action_type": "flag_updated", "details": {"flag_name": "step_12_confirmation_sent", "new_value": "confirmed"}}
+{"timestamp": "2025-07-18 13:11:28", "customer_id": "63643", "action_type": "flag_updated", "details": {"flag_name": "purchase_status", "new_value": "COMPLETED"}}
+{"timestamp": "2025-07-18 13:15:37", "customer_id": "577475", "action_type": "llm_intent_recognition", "details": {"intent": "provide_customer_info", "confidence": 0.95, "entities": {"cccd": "577475"}}}
+{"timestamp": "2025-07-18 13:15:37", "customer_id": "577475", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:15:37", "customer_id": "577475", "action_type": "action_handler_start", "details": {"action": "request_customer_info", "user_input": "{\"cccd\": \"577475\"}"}}
+{"timestamp": "2025-07-18 13:15:41", "customer_id": "577475", "action_type": "llm_extraction_response", "details": {"prompt": "\n    Bạn là một trợ lý trích xuất thông tin. Nhiệm vụ của bạn là trích xuất các thông tin sau từ đoạn văn của khách hàng:\n    - Họ và tên (name)\n    - Email (email)\n    - Số điện thoại (phone)\n    - Tên trường (school)\n    - Ngày sinh (dob) - định dạng DD/MM/YYYY\n    - Số CCCD (cccd)\n    - Địa chỉ (address)\n\n    Trả về kết quả dưới dạng đối tượng JSON. Nếu một thông tin không có trong đoạn văn, hãy đặt giá trị là null.\n    Đảm bảo đầu ra chỉ là đối tượng JSON, không có văn bản hay ký tự thừa nào khác.\n\n    Đoạn văn của khách hàng: \"{\"cccd\": \"577475\"}\"\n\n    Ví dụ:\n    Input: \"Tên tôi là Nguyễn Văn A, email nva@example.com, SĐT 0912345678. Tôi học Bách Khoa. Sinh 01/01/2000, CCCD 123456789012. Địa chỉ: Số 1, đường C, Hà Nội.\"\n    Output: {\"name\": \"Nguyễn Văn A\", \"email\": \"nva@example.com\", \"phone\": \"0912345678\", \"school\": \"Bách Khoa\", \"dob\": \"01/01/2000\", \"cccd\": \"123456789012\", \"address\": \"Số 1, đường C, Hà Nội.\"}\n\n    Input: \"{\"cccd\": \"577475\"}\"\n    Output:\n    ", "response": "```json\n{\n  \"name\": null,\n  \"email\": null,\n  \"phone\": null,\n  \"school\": null,\n  \"dob\": null,\n  \"cccd\": \"577475\",\n  \"address\": null\n}\n```"}}
+{"timestamp": "2025-07-18 13:15:41", "customer_id": "577475", "action_type": "customer_info_extracted", "details": {"data": {"name": null, "email": null, "phone": null, "school": null, "dob": null, "cccd": "577475", "address": null}}}
+{"timestamp": "2025-07-18 13:15:41", "customer_id": "577475", "action_type": "flag_updated", "details": {"flag_name": "customer_info", "new_value": {"name": null, "email": null, "phone": null, "school": null, "dob": null, "cccd": "577475", "address": null}}}
+{"timestamp": "2025-07-18 13:16:09", "customer_id": "837", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 13:16:09", "customer_id": "837", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:16:09", "customer_id": "837", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 13:16:09", "customer_id": "837", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 13:16:09", "customer_id": "837", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 13:21:30", "customer_id": "754754745", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 13:21:31", "customer_id": "754754745", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:21:31", "customer_id": "754754745", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 13:21:31", "customer_id": "754754745", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 13:21:31", "customer_id": "754754745", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 13:21:46", "customer_id": "754754745", "action_type": "llm_intent_recognition", "details": {"intent": "select_mos_version", "confidence": 0.95, "entities": {"version": "365"}}}
+{"timestamp": "2025-07-18 13:21:46", "customer_id": "754754745", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:21:46", "customer_id": "754754745", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "365"}}
+{"timestamp": "2025-07-18 13:21:46", "customer_id": "754754745", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "365"}}
+{"timestamp": "2025-07-18 13:21:46", "customer_id": "754754745", "action_type": "version_selected", "details": {"version": "365"}}
+{"timestamp": "2025-07-18 13:21:46", "customer_id": "754754745", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 13:22:09", "customer_id": "754754745", "action_type": "llm_intent_recognition", "details": {"intent": "select_class", "confidence": 0.85, "entities": {"class_code": "80A"}}}
+{"timestamp": "2025-07-18 13:22:09", "customer_id": "754754745", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:22:09", "customer_id": "754754745", "action_type": "action_handler_start", "details": {"action": "record_class_choice", "user_input": "80A"}}
+{"timestamp": "2025-07-18 13:22:09", "customer_id": "754754745", "action_type": "flag_updated", "details": {"flag_name": "step_6_class_choice", "new_value": "80A"}}
+{"timestamp": "2025-07-18 13:22:09", "customer_id": "754754745", "action_type": "class_selected", "details": {"class": "80A"}}
+{"timestamp": "2025-07-18 13:22:58", "customer_id": "754754745", "action_type": "llm_intent_recognition", "details": {"intent": "ask_subjects", "confidence": 0.95, "entities": {"subjects": ["Word", "Excel"]}}}
+{"timestamp": "2025-07-18 13:22:58", "customer_id": "754754745", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:22:58", "customer_id": "754754745", "action_type": "action_handler_start", "details": {"action": "ask_which_subjects", "user_input": "Word, Excel"}}
+{"timestamp": "2025-07-18 13:22:58", "customer_id": "754754745", "action_type": "flag_updated", "details": {"flag_name": "step_7_subjects_registered", "new_value": "Word, Excel"}}
+{"timestamp": "2025-07-18 13:22:58", "customer_id": "754754745", "action_type": "subjects_registered", "details": {"subjects": "Word, Excel"}}
+{"timestamp": "2025-07-18 13:23:12", "customer_id": "754754745", "action_type": "llm_intent_recognition", "details": {"intent": "initiate_registration", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 13:23:12", "customer_id": "754754745", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:23:12", "customer_id": "754754745", "action_type": "action_handler_start", "details": {"action": "request_customer_info", "user_input": "{}"}}
+{"timestamp": "2025-07-18 13:23:15", "customer_id": "754754745", "action_type": "llm_extraction_response", "details": {"prompt": "\n    Bạn là một trợ lý trích xuất thông tin. Nhiệm vụ của bạn là trích xuất các thông tin sau từ đoạn văn của khách hàng:\n    - Họ và tên (name)\n    - Email (email)\n    - Số điện thoại (phone)\n    - Tên trường (school)\n    - Ngày sinh (dob) - định dạng DD/MM/YYYY\n    - Số CCCD (cccd)\n    - Địa chỉ (address)\n\n    Trả về kết quả dưới dạng đối tượng JSON. Nếu một thông tin không có trong đoạn văn, hãy đặt giá trị là null.\n    Đảm bảo đầu ra chỉ là đối tượng JSON, không có văn bản hay ký tự thừa nào khác.\n\n    Đoạn văn của khách hàng: \"{}\"\n\n    Ví dụ:\n    Input: \"Tên tôi là Nguyễn Văn A, email nva@example.com, SĐT 0912345678. Tôi học Bách Khoa. Sinh 01/01/2000, CCCD 123456789012. Địa chỉ: Số 1, đường C, Hà Nội.\"\n    Output: {\"name\": \"Nguyễn Văn A\", \"email\": \"nva@example.com\", \"phone\": \"0912345678\", \"school\": \"Bách Khoa\", \"dob\": \"01/01/2000\", \"cccd\": \"123456789012\", \"address\": \"Số 1, đường C, Hà Nội.\"}\n\n    Input: \"{}\"\n    Output:\n    ", "response": "```json\n{}\n```"}}
+{"timestamp": "2025-07-18 13:23:15", "customer_id": "754754745", "action_type": "customer_info_extracted", "details": {"data": {}}}
+{"timestamp": "2025-07-18 13:23:15", "customer_id": "754754745", "action_type": "flag_updated", "details": {"flag_name": "customer_info", "new_value": {}}}
+{"timestamp": "2025-07-18 13:24:00", "customer_id": "754754745", "action_type": "llm_intent_recognition", "details": {"intent": "provide_customer_info", "confidence": 0.95, "entities": {"name": "Đặng Nguyên Bình", "email": "bms@gmail.com", "phone": "0980920953", "school": "HUST", "dob": "20/05/2004", "cccd": "937928579285", "address": "Hai Bà Trưng, Hà Nội"}}}
+{"timestamp": "2025-07-18 13:24:00", "customer_id": "754754745", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:24:00", "customer_id": "754754745", "action_type": "action_handler_start", "details": {"action": "request_customer_info", "user_input": "{\"name\": \"\\u0110\\u1eb7ng Nguy\\u00ean B\\u00ecnh\", \"email\": \"bms@gmail.com\", \"phone\": \"0980920953\", \"school\": \"HUST\", \"dob\": \"20/05/2004\", \"cccd\": \"937928579285\", \"address\": \"Hai B\\u00e0 Tr\\u01b0ng, H\\u00e0 N\\u1ed9i\"}"}}
+{"timestamp": "2025-07-18 13:24:06", "customer_id": "754754745", "action_type": "llm_extraction_response", "details": {"prompt": "\n    Bạn là một trợ lý trích xuất thông tin. Nhiệm vụ của bạn là trích xuất các thông tin sau từ đoạn văn của khách hàng:\n    - Họ và tên (name)\n    - Email (email)\n    - Số điện thoại (phone)\n    - Tên trường (school)\n    - Ngày sinh (dob) - định dạng DD/MM/YYYY\n    - Số CCCD (cccd)\n    - Địa chỉ (address)\n\n    Trả về kết quả dưới dạng đối tượng JSON. Nếu một thông tin không có trong đoạn văn, hãy đặt giá trị là null.\n    Đảm bảo đầu ra chỉ là đối tượng JSON, không có văn bản hay ký tự thừa nào khác.\n\n    Đoạn văn của khách hàng: \"{\"name\": \"\\u0110\\u1eb7ng Nguy\\u00ean B\\u00ecnh\", \"email\": \"bms@gmail.com\", \"phone\": \"0980920953\", \"school\": \"HUST\", \"dob\": \"20/05/2004\", \"cccd\": \"937928579285\", \"address\": \"Hai B\\u00e0 Tr\\u01b0ng, H\\u00e0 N\\u1ed9i\"}\"\n\n    Ví dụ:\n    Input: \"Tên tôi là Nguyễn Văn A, email nva@example.com, SĐT 0912345678. Tôi học Bách Khoa. Sinh 01/01/2000, CCCD 123456789012. Địa chỉ: Số 1, đường C, Hà Nội.\"\n    Output: {\"name\": \"Nguyễn Văn A\", \"email\": \"nva@example.com\", \"phone\": \"0912345678\", \"school\": \"Bách Khoa\", \"dob\": \"01/01/2000\", \"cccd\": \"123456789012\", \"address\": \"Số 1, đường C, Hà Nội.\"}\n\n    Input: \"{\"name\": \"\\u0110\\u1eb7ng Nguy\\u00ean B\\u00ecnh\", \"email\": \"bms@gmail.com\", \"phone\": \"0980920953\", \"school\": \"HUST\", \"dob\": \"20/05/2004\", \"cccd\": \"937928579285\", \"address\": \"Hai B\\u00e0 Tr\\u01b0ng, H\\u00e0 N\\u1ed9i\"}\"\n    Output:\n    ", "response": "```json\n{\n  \"name\": \"Nguyễn Nguyên Bích\",\n  \"email\": \"bms@gmail.com\",\n  \"phone\": \"0980920953\",\n  \"school\": \"HUST\",\n  \"dob\": \"20/05/2004\",\n  \"cccd\": \"937928579285\",\n  \"address\": \"Hai Bà Trưng, Hà Nội\"\n}\n```"}}
+{"timestamp": "2025-07-18 13:24:06", "customer_id": "754754745", "action_type": "customer_info_extracted", "details": {"data": {"name": "Nguyễn Nguyên Bích", "email": "bms@gmail.com", "phone": "0980920953", "school": "HUST", "dob": "20/05/2004", "cccd": "937928579285", "address": "Hai Bà Trưng, Hà Nội"}}}
+{"timestamp": "2025-07-18 13:24:06", "customer_id": "754754745", "action_type": "flag_updated", "details": {"flag_name": "customer_info", "new_value": {"name": "Nguyễn Nguyên Bích", "email": "bms@gmail.com", "phone": "0980920953", "school": "HUST", "dob": "20/05/2004", "cccd": "937928579285", "address": "Hai Bà Trưng, Hà Nội"}}}
+{"timestamp": "2025-07-18 13:29:20", "customer_id": "235253", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 13:29:21", "customer_id": "235253", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:29:21", "customer_id": "235253", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 13:29:21", "customer_id": "235253", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 13:29:21", "customer_id": "235253", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 13:29:30", "customer_id": "235253", "action_type": "llm_intent_recognition", "details": {"intent": "select_mos_version", "confidence": 0.95, "entities": {"version": "2019"}}}
+{"timestamp": "2025-07-18 13:29:31", "customer_id": "235253", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:29:31", "customer_id": "235253", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "2019"}}
+{"timestamp": "2025-07-18 13:29:31", "customer_id": "235253", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "2019"}}
+{"timestamp": "2025-07-18 13:29:31", "customer_id": "235253", "action_type": "version_selected", "details": {"version": "2019"}}
+{"timestamp": "2025-07-18 13:29:31", "customer_id": "235253", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 13:30:17", "customer_id": "4754754", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 13:30:17", "customer_id": "4754754", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:30:17", "customer_id": "4754754", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 13:30:17", "customer_id": "4754754", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 13:30:17", "customer_id": "4754754", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 13:30:26", "customer_id": "4754754", "action_type": "llm_intent_recognition", "details": {"intent": "select_mos_version", "confidence": 0.95, "entities": {"version": "365"}}}
+{"timestamp": "2025-07-18 13:30:26", "customer_id": "4754754", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:30:26", "customer_id": "4754754", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "365"}}
+{"timestamp": "2025-07-18 13:30:26", "customer_id": "4754754", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "365"}}
+{"timestamp": "2025-07-18 13:30:26", "customer_id": "4754754", "action_type": "version_selected", "details": {"version": "365"}}
+{"timestamp": "2025-07-18 13:30:26", "customer_id": "4754754", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 13:31:41", "customer_id": "463446", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 13:31:41", "customer_id": "463446", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:31:41", "customer_id": "463446", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 13:31:42", "customer_id": "463446", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 13:31:42", "customer_id": "463446", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 13:31:50", "customer_id": "463446", "action_type": "llm_intent_recognition", "details": {"intent": "select_mos_version", "confidence": 0.95, "entities": {"version": "2019"}}}
+{"timestamp": "2025-07-18 13:31:50", "customer_id": "463446", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:31:50", "customer_id": "463446", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "2019"}}
+{"timestamp": "2025-07-18 13:31:50", "customer_id": "463446", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "2019"}}
+{"timestamp": "2025-07-18 13:31:50", "customer_id": "463446", "action_type": "version_selected", "details": {"version": "2019"}}
+{"timestamp": "2025-07-18 13:31:50", "customer_id": "463446", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 13:32:53", "customer_id": "897", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 13:32:54", "customer_id": "897", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:32:54", "customer_id": "897", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 13:32:54", "customer_id": "897", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 13:32:54", "customer_id": "897", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 13:33:01", "customer_id": "897", "action_type": "llm_intent_recognition", "details": {"intent": "select_mos_version", "confidence": 0.95, "entities": {"version": "365"}}}
+{"timestamp": "2025-07-18 13:33:01", "customer_id": "897", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:33:01", "customer_id": "897", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "365"}}
+{"timestamp": "2025-07-18 13:33:01", "customer_id": "897", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "365"}}
+{"timestamp": "2025-07-18 13:33:01", "customer_id": "897", "action_type": "version_selected", "details": {"version": "365"}}
+{"timestamp": "2025-07-18 13:33:02", "customer_id": "897", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 13:33:02", "customer_id": "897", "action_type": "flag_updated", "details": {"flag_name": "last_sent_schedule", "new_value": "\n    LỚP 80B: MOS 365 APPS\n      - Bài mở đầu : 17/7/2025 | 18h-18h30\n      - WORD (WORD 80B): 17/7/2025 | 18h30-20h\n      - WORD (WORD 80B): 18/7/2025 | 18h30-20h\n      - WORD (WORD 80B): 19/7/2025 | 18h30-20h\n      - EXCEL (EXCEL 80B): 17/7/2025 | 20h15-21h45\n      - EXCEL (EXCEL 80B): 18/7/2025 | 20h15-21h45\n      - EXCEL (EXCEL 80B): 19/7/2025 | 20h15-21h45\n      - PPT (PPT 80B): 21/7/2025 | 18h-20h\n      - PPT (PPT 80B): 21/7/2025 | 20h-21h30\n      - PPT (PPT 80B): 22/7/2025 | 18h-19h30\n\n"}}
+{"timestamp": "2025-07-18 13:33:02", "customer_id": "897", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "365"}}
+{"timestamp": "2025-07-18 13:33:19", "customer_id": "897", "action_type": "llm_intent_recognition", "details": {"intent": "select_class", "confidence": 0.95, "entities": {"class_code": "80B"}}}
+{"timestamp": "2025-07-18 13:33:20", "customer_id": "897", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:33:20", "customer_id": "897", "action_type": "action_handler_start", "details": {"action": "record_class_choice", "user_input": "80B"}}
+{"timestamp": "2025-07-18 13:33:20", "customer_id": "897", "action_type": "flag_updated", "details": {"flag_name": "step_6_class_choice", "new_value": "80B"}}
+{"timestamp": "2025-07-18 13:33:20", "customer_id": "897", "action_type": "class_selected", "details": {"class": "80B"}}
+{"timestamp": "2025-07-18 13:33:32", "customer_id": "897", "action_type": "llm_intent_recognition", "details": {"intent": "initiate_registration", "confidence": 0.95, "entities": {"select_class": ["80B"]}}}
+{"timestamp": "2025-07-18 13:33:33", "customer_id": "897", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:33:56", "customer_id": "897", "action_type": "llm_intent_recognition", "details": {"intent": "select_class", "confidence": 0.85, "entities": {"class_code": ["80B"]}}}
+{"timestamp": "2025-07-18 13:33:57", "customer_id": "897", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:33:57", "customer_id": "897", "action_type": "action_handler_start", "details": {"action": "record_class_choice", "user_input": ["80B"]}}
+{"timestamp": "2025-07-18 13:59:32", "customer_id": "043409", "action_type": "llm_intent_recognition", "details": {"intent": "greet", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 13:59:33", "customer_id": "043409", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:59:33", "customer_id": "043409", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 13:59:33", "customer_id": "043409", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 13:59:33", "customer_id": "043409", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 13:59:41", "customer_id": "043409", "action_type": "llm_intent_recognition", "details": {"intent": "select_mos_version", "confidence": 0.95, "entities": {"version": "365"}}}
+{"timestamp": "2025-07-18 13:59:42", "customer_id": "043409", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 13:59:42", "customer_id": "043409", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "365"}}
+{"timestamp": "2025-07-18 13:59:42", "customer_id": "043409", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "365"}}
+{"timestamp": "2025-07-18 13:59:42", "customer_id": "043409", "action_type": "version_selected", "details": {"version": "365"}}
+{"timestamp": "2025-07-18 13:59:42", "customer_id": "043409", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}
+{"timestamp": "2025-07-18 13:59:42", "customer_id": "043409", "action_type": "flag_updated", "details": {"flag_name": "last_sent_schedule", "new_value": "\n    LỚP 80B: MOS 365 APPS\n      - Bài mở đầu : 17/7/2025 | 18h-18h30\n      - WORD (WORD 80B): 17/7/2025 | 18h30-20h\n      - WORD (WORD 80B): 18/7/2025 | 18h30-20h\n      - WORD (WORD 80B): 19/7/2025 | 18h30-20h\n      - EXCEL (EXCEL 80B): 17/7/2025 | 20h15-21h45\n      - EXCEL (EXCEL 80B): 18/7/2025 | 20h15-21h45\n      - EXCEL (EXCEL 80B): 19/7/2025 | 20h15-21h45\n      - PPT (PPT 80B): 21/7/2025 | 18h-20h\n      - PPT (PPT 80B): 21/7/2025 | 20h-21h30\n      - PPT (PPT 80B): 22/7/2025 | 18h-19h30\n\n"}}
+{"timestamp": "2025-07-18 13:59:42", "customer_id": "043409", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "365"}}
+{"timestamp": "2025-07-18 13:59:55", "customer_id": "043409", "action_type": "llm_intent_recognition", "details": {"intent": "select_mos_version", "confidence": 0.95, "entities": null}}
+{"timestamp": "2025-07-18 13:59:55", "customer_id": "043409", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 14:00:22", "customer_id": "043409", "action_type": "llm_intent_recognition", "details": {"intent": "select_class", "confidence": 0.95, "entities": {"class_code": "80B"}}}
+{"timestamp": "2025-07-18 14:00:23", "customer_id": "043409", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 14:00:23", "customer_id": "043409", "action_type": "action_handler_start", "details": {"action": "record_class_choice", "user_input": "80B"}}
+{"timestamp": "2025-07-18 14:00:23", "customer_id": "043409", "action_type": "flag_updated", "details": {"flag_name": "step_6_class_choice", "new_value": "80B"}}
+{"timestamp": "2025-07-18 14:00:23", "customer_id": "043409", "action_type": "class_selected", "details": {"class": "80B"}}
+{"timestamp": "2025-07-18 14:00:37", "customer_id": "043409", "action_type": "llm_intent_recognition", "details": {"intent": "ask_subjects", "confidence": 0.95, "entities": {"subjects": ["Word", "Excel", "PowerPoint"]}}}
+{"timestamp": "2025-07-18 14:00:38", "customer_id": "043409", "action_type": "milvus_search_error", "details": {"error": "<ConnectionNotExistException: (code=1, message=should create connection first.)>"}}
+{"timestamp": "2025-07-18 14:00:38", "customer_id": "043409", "action_type": "action_handler_start", "details": {"action": "ask_which_subjects", "user_input": "Word, Excel, PowerPoint"}}
+{"timestamp": "2025-07-18 14:00:38", "customer_id": "043409", "action_type": "flag_updated", "details": {"flag_name": "step_7_subjects_registered", "new_value": "Word, Excel, PowerPoint"}}
+{"timestamp": "2025-07-18 14:00:38", "customer_id": "043409", "action_type": "subjects_registered", "details": {"subjects": "Word, Excel, PowerPoint"}}
+{"timestamp": "2025-07-18 14:42:40", "customer_id": "7574754754", "action_type": "action_selected", "details": {"action_name": "greet_and_ask_version"}}
+{"timestamp": "2025-07-18 14:42:45", "customer_id": "7574754754", "action_type": "action_handler_start", "details": {"action": "greet_and_ask_version", "user_input": "Hi"}}
+{"timestamp": "2025-07-18 14:42:45", "customer_id": "7574754754", "action_type": "flag_updated", "details": {"flag_name": "step_1_greeting", "new_value": "greeted"}}
+{"timestamp": "2025-07-18 14:42:45", "customer_id": "7574754754", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_interest", "new_value": "asked"}}
+{"timestamp": "2025-07-18 14:43:15", "customer_id": "7574754754", "action_type": "action_selected", "details": {"action_name": "record_version_and_provide_schedule"}}
+{"timestamp": "2025-07-18 14:43:19", "customer_id": "7574754754", "action_type": "action_handler_start", "details": {"action": "record_version_and_provide_schedule", "user_input": "365"}}
+{"timestamp": "2025-07-18 14:43:19", "customer_id": "7574754754", "action_type": "flag_updated", "details": {"flag_name": "step_2_version_selected", "new_value": "365"}}
+{"timestamp": "2025-07-18 14:43:19", "customer_id": "7574754754", "action_type": "version_selected", "details": {"version": "365"}}
+{"timestamp": "2025-07-18 14:43:19", "customer_id": "7574754754", "action_type": "flag_updated", "details": {"flag_name": "step_3_schedule_sent", "new_value": "sent"}}

@@ -1,0 +1,64 @@
+QUY TRÌNH CSKH TRUNG TÂM TinZ (GẮN NHÃN)
+
+1. Bước 1: Chào hỏi
+Nhân viên: Chào em!
+
+2. Bước 2: Hỏi về phiên bản học
+Nhân viên: Hiện tại TinZ đang triển khai dạy Mos Miễn Phí cho 2 phiên bản Mos 2019 và Mos 365, không biết em đang quan tâm đến phiên bản nào em nhỉ?
+
+3. Bước 3: Học viên chọn phiên bản
+Học viên: Em quan tâm đến phiên bản 2019 (hoặc 365).
+Nhân viên: Gửi thông tin lớp học.
+
+4. Bước 4: Gửi thông tin lớp học
+Nhân viên: Gửi chi tiết các lớp học hiện tại
+
+5. Bước 5: Giới thiệu chương trình học miễn phí
+Nhân viên:
+Hiện tại TinZ đang triển khai dạy MOS MIỄN PHÍ cho 2 phiên bản MOS 365 và MOS 2019 bằng Tiếng Việt và Tiếng Anh
+- Hình thức học là Online
+- Đối tượng là Học sinh, Sinh viên và người có nhu cầu học trên cả nước
+- Mục tiêu: giúp 100.000 bạn trẻ Việt Nam có chứng chỉ MOS miễn phí
+- Ưu đãi thêm: giảm lệ phí thi 50k/môn, 200k/3 môn khi thi tại TinZ
+
+6. Bước 6: Hỏi học viên chọn lớp
+Nhân viên: Hiện trung tâm có các lịch học này, em muốn tham gia lớp nào nè?
+
+7. Bước 7: Hỏi số môn đăng ký
+Học viên: Em muốn học lớp 80B.
+Nhân viên: Mình đăng ký mấy môn em nhỉ?
+
+8. Bước 8: Thu thập thông tin cá nhân
+Nhân viên: Cho admin xin các thông tin:
+Họ và tên + Email + SĐT + Tên trường + Ngày/tháng/năm sinh + CCCD + Địa chỉ đang ở (xã + thành phố)
+
+9. Bước 9: Học viên cung cấp thông tin và hỏi cọc
+Học viên: Đây là thông tin của em...
+Nhân viên:
+Theo quy định, em cọc 100k/môn. Học 3 môn cọc 300k. Tiền này được trừ vào lệ phí thi.
+Em còn được giảm thêm 200k lệ phí nếu thi qua trung tâm.
+
+10. Bước 10: Gửi thông tin chuyển khoản
+Nhân viên:
+Ad gửi thông tin chuyển khoản:
+- STK: 1396888686
+- Ngân hàng: VPBank
+- Chủ TK: CÔNG TY TNHH TIN HỌC THẾ HỆ Z VÀ GIÁO DỤC
+- Nội dung chuyển khoản: CỌC + Họ tên + SĐT
+Sau khi chuyển khoản, vui lòng xác nhận và gửi bill qua Page TinZ.
+
+11. Bước 11: Học viên gửi bill + chia sẻ bài viết
+Học viên: Gửi ảnh bill và xác nhận.
+Nhân viên:
+Em share giúp ad bài viết này: https://www.facebook.com/tinzcenter.tinhocmos/posts/pfbid02o2tas9TwtUrEEacT2qDT8L94Y7y8YBYUjkvMG4iPDudARnTQBeAqxyCUFG63nCjQl
+- Share công khai
+- Tag 3–5 bạn bè
+- Gửi ảnh minh chứng để xác nhận đăng ký lớp học.
+- Lưu ý: Share bài đúng quy định: Share công khai, gắn hatag #hocmosfreecungtinz (Nhớ giữ không xoá bài share để được gửi mail và duyệt vào nhóm lớp)
+Cảm ơn em đã tin tưởng và đồng hành cùng TinZ 
+
+12. Bước 12: Xác nhận đã nhận chuyển khoản
+Nhân viên:
+Cảm ơn em. Trung tâm đã nhận chuyển khoản.
+Trước buổi học 2–3 ngày, em sẽ nhận được mail kèm link vào nhóm lớp.
+Nếu không thấy mail, nhắn tin lại Page để được hỗ trợ.

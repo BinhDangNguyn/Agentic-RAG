@@ -1,0 +1,276 @@
+# Cấu Trúc Logic Cốt Lõi của Chatbot CSKH TinZ
+
+Tài liệu này giải thích về các cấu trúc và luồng hoạt động khác nhau đã được thử nghiệm cho chatbot chăm sóc khách hàng (CSKH) của TinZ.
+
+## PHƯƠNG PHÁP TIẾP CẬN CHÍNH: CHATBOT TỰ HÀNH (TOOL-DRIVEN AGENT)
+
+Đây là phương pháp tiếp cận tiên tiến và linh hoạt nhất, được triển khai trong file `new_qwen_with_tool.py`. Logic này biến chatbot từ một cỗ máy kịch bản thành một tác tử (agent) tự hành, có khả năng ra quyết định.
+
+### 1. Khái Niệm Cốt Lõi: Chuyển Từ Kịch Bản Cứng sang Tác Tử Tự Hành
+
+Thay vì tuân theo một danh sách các bước được lập trình sẵn (`process_flow`), chatbot giờ đây sẽ tự quyết định hành động nào cần thực hiện dựa trên ngữ cảnh của cuộc trò chuyện. Quyền điều khiển luồng hội thoại được trao cho Mô hình Ngôn ngữ Lớn (LLM).
+
+### 2. Các Thành Phần Chính
+
+#### a. Xây Dựng "Hộp Công Cụ" cho LLM (Tool Schema)
+
+- **Mục đích:** Để LLM biết nó có những khả năng gì, code sẽ tự động đọc tất cả các hàm trong file `tools_new.py` và tạo ra một "sơ đồ công cụ" (tool schema) dưới dạng JSON.
+- **Hàm thực hiện:** `build_tools_schema()`
+- **Sơ đồ này mô tả cho LLM:**
+    - `name`: Tên của công cụ (ví dụ: `record_version_and_provide_schedule`).
+    - `description`: Công cụ này dùng để làm gì (lấy từ docstring của hàm).
+    - `parameters`: Các thông tin đầu vào mà công cụ cần.
+
+- **Ví dụ về Sơ đồ cho một công cụ:**
+
+```json
+{
+  "type": "function",
+  "function": {
+    "name": "record_version_and_provide_schedule",
+    "description": "Bước 2: Sau khi khách đã chọn phiên bản, cung cấp lịch học và yêu cầu chọn lớp.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "version": {
+          "type": "string"
+        }
+      },
+      "required": ["version"]
+    }
+  }
+}
+```
+
+#### b. System Prompt Hướng Dẫn
+
+System prompt được cập nhật với chỉ dẫn quan trọng: **"Chỉ gọi tool để xử lý từng bước, không tự trả lời khi đã có tool phù hợp."** Lệnh này buộc LLM phải ưu tiên sử dụng các công cụ đã được cung cấp.
+
+### 3. Vòng Lặp Tương Tác (The Agent Loop)
+
+Đây là luồng xử lý cốt lõi khi có tin nhắn từ người dùng, được quản lý bởi hàm `_call_llm`:
+
+1.  **Người dùng gửi tin nhắn.**
+
+2.  **Python Gửi Yêu Cầu đến LLM:** Toàn bộ lịch sử hội thoại và sơ đồ của tất cả các công cụ được đóng gói và gửi đến LLM.
+
+3.  **LLM Phân Tích và Ra Quyết Định:** LLM đọc yêu cầu của người dùng trong ngữ cảnh cuộc trò chuyện và quyết định:
+    *   **Nếu cần hành động:** Nó sẽ không trả lời ngay mà thay vào đó tạo ra một yêu cầu gọi công cụ (tool call). Ví dụ: `tool_calls: [{"function": {"name": "greeting_and_ask_version", "arguments": {}}}]`.
+    *   **Nếu không cần hành động:** Nó sẽ trả lời trực tiếp bằng văn bản.
+
+4.  **Python Nhận và Thực Thi Công Cụ:**
+    *   Code Python nhận diện được yêu cầu gọi công cụ từ LLM.
+    *   Nó tìm và chạy hàm Python tương ứng trong `tools_new.py` với các tham số do LLM cung cấp.
+
+5.  **Python Gửi Kết Quả Công Cụ Ngược Lại LLM:**
+    *   Kết quả trả về từ hàm Python (ví dụ: một chuỗi văn bản chứa lịch học) được đóng gói vào một tin nhắn đặc biệt có vai trò `"role": "tool"`.
+    *   Lịch sử hội thoại được cập nhật với tin nhắn kết quả này và được gửi lại cho LLM.
+
+6.  **LLM Tổng Hợp và Trả Lời Người Dùng:**
+    *   Nhận được kết quả từ công cụ, LLM bây giờ có đủ thông tin để tạo ra một câu trả lời cuối cùng, tự nhiên và đầy đủ cho người dùng.
+
+Cách tiếp cận này giúp chatbot trở nên thông minh, linh hoạt hơn rất nhiều, có khả năng xử lý các yêu cầu phức tạp và không theo tuần tự một cách hiệu quả.
+
+---
+
+## KIẾN THỨC CƠ BẢN VỀ TOOL SCHEMA VÀ XỬ LÝ LỖI
+
+### 1. Giải Thích Sơ Đồ Công Cụ Cơ Bản (Basic Tool Schema)
+
+Một "tool schema" là một bản mô tả có cấu trúc (thường là JSON) mà bạn cung cấp cho LLM để giải thích về một hàm mà nó có thể yêu cầu code của bạn thực thi. Đây là cầu nối giữa ngôn ngữ tự nhiên của người dùng và code có cấu trúc.
+
+- **Các thành phần chính:**
+    - **`type`**: Luôn là `"function"`.
+    - **`function`**: Đối tượng chứa chi tiết về hàm.
+        - **`name`** (bắt buộc): Tên chính xác của hàm trong code.
+        - **`description`** (bắt buộc): Mô tả chức năng của công cụ. **Đây là phần quan trọng nhất** để LLM quyết định có sử dụng công cụ hay không.
+        - **`parameters`** (bắt buộc): Mô tả các tham số mà hàm chấp nhận, bao gồm `type` (kiểu dữ liệu), `properties` (chi tiết từng tham số) và `required` (danh sách các tham số bắt buộc).
+
+- **Ví dụ hàm `get_weather(location, unit="celsius")`:**
+```json
+{
+  "type": "function",
+  "function": {
+    "name": "get_weather",
+    "description": "Lấy thông tin thời tiết hiện tại cho một địa điểm.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "location": {
+          "type": "string",
+          "description": "Thành phố và tỉnh/bang, ví dụ: Hà Nội, VN"
+        },
+        "unit": {
+          "type": "string",
+          "description": "Đơn vị nhiệt độ, 'celsius' hoặc 'fahrenheit'"
+        }
+      },
+      "required": ["location"]
+    }
+  }
+}
+```
+
+### 2. Xử Lý Lỗi: Vòng Lặp Gọi Tool (Repetitive Tool Calling)
+
+Đây là một lỗi phổ biến khi agent bị kẹt, gọi đi gọi lại cùng một công cụ mà không có tiến triển. 
+
+- **Nguyên nhân thường gặp:**
+    1.  **Mô tả công cụ (description) quá mơ hồ:** LLM không biết khi nào công việc của nó hoàn thành.
+    2.  **System prompt không rõ ràng:** Không có chỉ dẫn về việc phải làm gì sau khi có kết quả từ tool.
+    3.  **Kết quả từ tool không hữu ích:** Tool trả về lỗi chung chung hoặc dữ liệu khó hiểu, khiến LLM phải thử lại.
+    4.  **Thiếu quản lý trạng thái:** Agent không nhớ nó đã thử làm gì.
+
+- **Cách phòng tránh và khắc phục:**
+    1.  **Cải thiện System Prompt:** Thêm các chỉ dẫn rõ ràng.
+        *   *"Một khi bạn đã có đủ thông tin để trả lời người dùng, hãy trả lời trực tiếp mà không dùng thêm công cụ nào nữa."*
+        *   *"Nếu bạn đã thử một công cụ và không thành công, đừng thử lại y hệt như vậy. Thay vào đó, hãy báo cho người dùng biết bạn không tìm thấy thông tin."*
+
+    2.  **Viết Mô Tả Công Cụ Tốt Hơn:** Mô tả phải thật cụ thể.
+        *   **Tệ:** `"Tìm kiếm người dùng."`
+        *   **Tốt:** `"Tìm hồ sơ người dùng bằng username duy nhất. Trả về tên đầy đủ và email. Nếu không tìm thấy, trả về lỗi 'không tìm thấy'. **Không sử dụng lại công cụ này nếu đã không tìm thấy người dùng.**"`
+
+    3.  **Cung Cấp Kết Quả Tool Hữu Ích (Đặc biệt là lỗi):**
+        *   **Lỗi tệ:** `{"error": "Thất bại"}`
+        *   **Lỗi tốt:** `{"error": "Yêu cầu API thất bại. User ID '123-abc' không tồn tại. Hãy hỏi người dùng để có ID chính xác."}`
+
+    4.  **Xây Dựng Logic An Toàn trong Code:**
+        *   **Giới hạn số lần lặp (Iteration Limit):** Đây là biện pháp an toàn quan trọng nhất. Đếm số lần gọi tool trong một lượt. Nếu vượt quá một ngưỡng (ví dụ: 5 lần), hãy ngắt vòng lặp và báo lỗi.
+        *   **Theo dõi lịch sử gọi tool:** Trước khi thực hiện một lệnh gọi tool, hãy kiểm tra xem lệnh gọi y hệt (cùng tên, cùng tham số) đã được thực hiện trong lượt này chưa. Nếu có, hãy chặn nó lại.
+
+---
+
+## CÁC PHƯƠNG PHÁP TIẾP CẬN THỬ NGHIỆM KHÁC
+
+(Phần này giữ nguyên như cũ)
+
+### 1. Luồng Logic Cũ: State Machine (Máy Trạng Thái)
+
+- **File ví dụ:** `main_gemma.py`, `main copy 2.py`
+- **Mô tả:** Đây là cấu trúc ban đầu, hoạt động như một máy trạng thái, trong đó mỗi trạng thái tương ứng với một bước trong quy trình CSKH. Luồng hội thoại được định sẵn trong danh sách `process_flow` và chatbot di chuyển qua từng bước một cách tuần tự.
+- **Hạn chế:** Cấu trúc này cứng nhắc, không thể xử lý các tình huống ngoài luồng và giới hạn khả năng sáng tạo của LLM.
+
+### 2. Các Biến Thể Logic Xử Lý Đầu Vào
+
+Trong khuôn khổ State Machine, hai luồng logic xử lý thông tin người dùng đã được thử nghiệm:
+
+#### a. Luồng "Validate -> Extract" (Xác thực trước -> Trích xuất sau)
+
+- **File ví dụ:** `main_gemma.py`
+- **Quy trình:** (1) Nhận input -> (2) Dùng LLM để xác thực input có hợp lệ không -> (3) Nếu hợp lệ, dùng LLM để trích xuất thông tin.
+- **Ưu/Nhược điểm:** An toàn hơn nhưng chậm hơn do cần 2 lần gọi LLM.
+
+#### b. Luồng "Extract -> Validate" (Trích xuất trước -> Xác thực sau)
+
+- **File ví dụ:** `extract_valid.py`
+- **Quy trình:** (1) Nhận input -> (2) Dùng LLM để trích xuất thông tin ngay lập tức -> (3) Dùng LLM để xác thực thông tin đã được trích xuất.
+- **Ưu/Nhược điểm:** Nhanh hơn nhưng có rủi ro trích xuất sai thông tin ngay từ đầu.
+
+---
+
+## SO SÁNH CÁC MÔ HÌNH LLM ĐÃ SỬ DỤNG
+
+(Phần này giữ nguyên như cũ)
+
+### 1. Gemma 3 (của Google)
+
+**Ưu điểm:**
+
+*   **Hiệu suất cao & Hiệu quả:** Các mô hình Gemma được biết đến với hiệu suất mạnh mẽ, thường vượt trội hơn các mô hình khác trong cùng phân khúc kích thước. Chúng được thiết kế nhẹ và có thể chạy trên nhiều loại phần cứng, giúp tiết kiệm chi phí.
+*   **Mã nguồn mở & Dễ tiếp cận:** Google phát hành Gemma với trọng số mở, cho phép các nhà phát triển tải về, tinh chỉnh và tùy biến mô hình cho nhu cầu cụ thể của họ.
+*   **Hỗ trợ đa ngôn ngữ tốt:** Các mô hình Gemma lớn hơn được đào tạo trên bộ dữ liệu đa dạng với sự hỗ trợ cho hơn 140 ngôn ngữ.
+*   **Hỗ trợ gọi hàm (Function Calling):** Gemma hỗ trợ gọi hàm, một tính năng quan trọng để xây dựng các quy trình tự động và các agent thông minh.
+
+**Nhược điểm:**
+
+*   **Có thể tạo ra kết quả vô nghĩa:** Một số người dùng đã báo cáo rằng các mô hình Gemma lớn hơn đôi khi có thể tạo ra các kết quả lạ, giống như mã lập trình hoặc vô nghĩa.
+*   **Khả năng truy xuất thông tin thực tế yếu hơn:** Trong một số bài kiểm tra, Gemma đã cho thấy yếu hơn các đối thủ trong các tác vụ yêu cầu truy xuất thông tin thực tế một cách trực tiếp.
+*   **Hạn chế về lý luận:** Mặc dù mạnh mẽ, một số đánh giá cho thấy Gemma có thể thua kém các mô hình hàng đầu khác như Llama 3 trong các tác vụ đòi hỏi lý luận phức tạp.
+
+### 2. Llama 3 (của Meta)
+
+**Ưu điểm:**
+
+*   **Hiệu suất hàng đầu:** Llama 3 được công nhận rộng rãi là một trong những mô hình mã nguồn mở tốt nhất hiện có. Nó xuất sắc trong nhiều tác vụ, bao gồm lý luận, tạo mã và viết sáng tạo.
+*   **Mã nguồn mở & Cộng đồng lớn:** Llama 3 là mã nguồn mở và có một cộng đồng lớn, năng động, giúp dễ dàng tìm thấy tài liệu, sự hỗ trợ và các phiên bản đã được tinh chỉnh.
+*   **Kiến trúc cải tiến:** Llama 3 có tokenizer được cải tiến và kiến trúc hiệu quả hơn, dẫn đến hiệu suất tốt hơn.
+*   **Giọng văn thân thiện:** Llama 3 thường được khen ngợi vì giọng văn thân thiện, tự nhiên và tích cực.
+
+**Nhược điểm:**
+
+*   **Gặp khó khăn với các tác vụ siêu phức tạp:** Llama 3 vẫn có thể gặp khó khăn với các tác vụ đòi hỏi lý luận sâu, nhiều bước, đặc biệt là trong toán học và logic nâng cao.
+*   **Nguy cơ lạm dụng:** Là một mô hình mã nguồn mở mạnh mẽ, có những lo ngại về khả năng bị lạm dụng để tạo ra thông tin sai lệch.
+*   **Yêu cầu tài nguyên cao:** Các mô hình Llama 3 lớn hơn có thể yêu cầu tài nguyên tính toán (VRAM) đáng kể để chạy hiệu quả.
+
+### 3. DeepSeek (Cụ thể là DeepSeek-V2)
+
+**Ưu điểm:**
+
+*   **Kinh tế và Hiệu quả:** DeepSeek-V2 sử dụng kiến trúc Mixture-of-Experts (MoE), rất hiệu quả. Điều này giúp suy luận nhanh hơn và chi phí đào tạo thấp hơn.
+*   **Xuất sắc cho lập trình:** Các mô hình DeepSeek luôn đứng đầu trong các bài kiểm tra về lập trình. Chúng có hiểu biết sâu sắc về nhiều ngôn ngữ lập trình.
+*   **Khả năng lý luận và toán học tốt:** Ngoài lập trình, DeepSeek còn được đánh giá cao về hiệu suất trong các tác vụ toán học và lý luận chung.
+*   **Mã nguồn mở:** DeepSeek là mã nguồn mở, cho phép cộng đồng đóng góp và dễ dàng tiếp cận.
+
+**Nhược điểm:**
+
+*   **Có thể tạo ra thông tin sai lệch:** Giống như tất cả các LLM, DeepSeek đôi khi có thể tạo ra thông tin có vẻ hợp lý nhưng không chính xác (ảo giác).
+*   **Hạn chế về sự sáng tạo:** Một số người dùng đã lưu ý rằng mô hình này, mặc dù có kỹ thuật tốt, đôi khi có thể thiếu sự sáng tạo và độc đáo trong các câu trả lời.
+*   **Cộng đồng hỗ trợ còn mới:** Cộng đồng xung quanh DeepSeek chưa lớn bằng Llama, điều này có thể có nghĩa là có ít tài nguyên và các phiên bản tinh chỉnh từ cộng đồng hơn.
+
+### 4. Qwen (Cụ thể là Qwen 3)
+
+**Ưu điểm:**
+
+*   **Chế độ lý luận linh hoạt:** Qwen 3 có hệ thống "suy nghĩ lai" độc đáo cho phép nó chuyển đổi giữa "chế độ suy nghĩ" cho các tác vụ phức tạp và "chế độ không suy nghĩ" cho các câu trả lời nhanh hơn.
+*   **Khả năng đa ngôn ngữ và lập trình mạnh mẽ:** Qwen 3 được đào tạo trên một bộ dữ liệu khổng lồ bao gồm 119 ngôn ngữ và phương ngữ. Nó cũng có khả năng lập trình mạnh mẽ.
+*   **Kiến trúc hiệu quả:** Dòng Qwen bao gồm cả các mô hình "dense" tiêu chuẩn và các mô hình Mixture-of-Experts (MoE) hiệu quả hơn, giúp các phiên bản lớn hơn có thể truy cập được để triển khai cục bộ.
+
+**Nhược điểm:**
+
+*   **Lý luận và độ chính xác thực tế không nhất quán:** Qwen 3 đôi khi có thể mắc lỗi trong lý luận và đã được biết là có vấn đề với việc lặp lại hoặc ảo giác.
+*   **Khả năng lý luận không gian yếu:** Khả năng lý luận không gian của mô hình là một hạn chế đáng chú ý.
+*   **Có khả năng kiểm duyệt quá mức:** Qwen được thiết kế để rất an toàn và đưa ra các câu trả lời trung lập về các chủ đề nhạy cảm. Tuy nhiên, điều này đôi khi có thể dẫn đến việc nó quá thận trọng hoặc từ chối trả lời các câu hỏi phức tạp.
+
+## CÁC KHO LƯU TRỮ GITHUB THAM KHẢO
+
+Dưới đây là danh sách các kho lưu trữ GitHub mã nguồn mở liên quan đến các khái niệm được thảo luận trong tài liệu này.
+
+### 1. Về Logic Chính: Agent Tự Hành & Gọi Tool (Tool-Driven Agents)
+
+Các repo này tập trung vào việc xây dựng các agent linh hoạt có khả năng tự quyết định và sử dụng công cụ.
+
+*   **LangChain (Python & JS):**
+    *   **Link:** https://github.com/langchain-ai/langchain
+    *   **Lý do hữu ích:** Framework phổ biến nhất để xây dựng ứng dụng LLM. Nó cung cấp các khối xây dựng mạnh mẽ để tạo agent, quản lý tool, và xử lý các chuỗi gọi phức tạp.
+
+*   **LlamaIndex (Python & JS):**
+    *   **Link:** https://github.com/run-llama/llama_index
+    *   **Lý do hữu ích:** Cung cấp các cách dễ dàng để biến bất kỳ hàm Python nào thành một công cụ cho LLM, rất giống với cách tiếp cận agent-driven.
+
+*   **Ví dụ về Gọi Tool với Ollama:**
+    *   **Link:** https://github.com/ollama/ollama-python
+    *   **Lý do hữu ích:** Thư viện Python chính thức cho Ollama. Các ví dụ trong repo này cho thấy cách triển khai gọi tool trực tiếp mà không cần framework lớn, giúp hiểu rõ hơn về API ở mức độ thấp.
+
+### 2. Về Logic Cũ: Chatbot Dựa trên State Machine
+
+Các repo này thể hiện cách tiếp cận dựa trên kịch bản cứng, nơi luồng hội thoại được lập trình sẵn.
+
+*   **Simple Python State Machine:**
+    *   **Link:** https://github.com/pytransitions/transitions
+    *   **Lý do hữu ích:** Một thư viện Python nhẹ để tạo các máy trạng thái (state machines), minh họa hoàn hảo logic cốt lõi của việc chuyển đổi giữa các trạng thái (các bước trong `process_flow`).
+
+*   **Rasa - Open Source Conversational AI:**
+    *   **Link:** https://github.com/RasaHQ/rasa
+    *   **Lý do hữu ích:** Một framework mạnh mẽ để xây dựng chatbot. Khái niệm "stories" của nó về cơ bản là các luồng hội thoại được định sẵn, rất giống với `process_flow`.
+
+### 3. Về Xử Lý Lỗi Vòng Lặp Gọi Tool
+
+Các cuộc thảo luận và giải pháp cho vấn đề agent bị kẹt trong vòng lặp.
+
+*   **Thảo luận trong LangChain:**
+    *   **Link:** https://github.com/langchain-ai/langchain/issues/1358
+    *   **Lý do hữu ích:** Một "issue" kinh điển nơi các nhà phát triển thảo luận về nguyên nhân và giải pháp cho việc agent bị kẹt trong vòng lặp, ví dụ như `max_iterations`.
+
+*   **Guardrails AI:**
+    *   **Link:** https://github.com/guardrails-ai/guardrails
+    *   **Lý do hữu ích:** Repo này tập trung vào việc đảm bảo LLM hoạt động đáng tin cậy. Nó có thể được dùng để xây dựng các biện pháp bảo vệ chống lại các hành vi không mong muốn như vòng lặp.

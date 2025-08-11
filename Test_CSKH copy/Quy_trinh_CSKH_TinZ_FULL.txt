@@ -1,0 +1,56 @@
+QUY TRÌNH CSKH TRUNG TÂM TinZ (GỘP CẢ LỊCH HỌC)
+
+--- HƯỚNG DẪN CSKH ---
+
+**BƯỚC 1: CHÀO HỎI VÀ XÁC ĐỊNH PHIÊN BẢN MOS QUAN TÂM**
+*   **Agent nói:** Chào em! Hiện tại TinZ đang triển khai dạy MOS Miễn Phí cho 2 phiên bản Mos 2019 và Mos 365. Không biết em đang quan tâm đến phiên bản nào em nhỉ?
+*   **Khách hàng phản hồi (dự kiến):** (Chọn phiên bản, ví dụ: "MOS 2019" hoặc "MOS 365")
+
+**BƯỚC 2: CUNG CẤP THÔNG TIN LỚP HỌC VÀ LỊCH HỌC**
+*   **Agent nói:** (Sau khi khách hàng chọn phiên bản, Agent sẽ gửi thông tin chi tiết về các lớp học và lịch học tương ứng với phiên bản đã chọn.)
+ 
+    Hiện trung tâm có các lịch học này, mình muốn tham gia lớp nào em nè?
+*   **Khách hàng phản hồi (dự kiến):** (Chọn một lớp, ví dụ: "Lớp 80A" hoặc "Lớp MOS 365")
+**BƯỚC 3: LỰA CHỌN LỚP HỌC WORD HOẶC EXCEL HOẶC POWERPOINT (PPT)
+*   **Agent nói:** (Sau khi khách hàng chọn lớp, Agent sẽ hỏi số lượng môn học.)
+    Mình đăng ký mấy môn em nhỉ? (Word, Excel, PowerPoint)
+*   **Khách hàng phản hồi (dự kiến):** (Nêu số lượng hoặc tên các môn, ví dụ: "3 môn" hoặc "Word và Excel")
+
+**BƯỚC 4: GIẢI THÍCH ƯU ĐÃI**
+*   **Agent nói:** (Sau khi khách hàng chọn môn, Agent sẽ giải thích chương trình ưu đãi.)
+    Hiện tại TinZ đang triển khai dạy MOS MIỄN PHÍ cho 2 phiên bản MOS 365 và MOS 2019 bằng Tiếng Việt và Tiếng Anh.
+    - Hình thức học là Online
+    - Đối tượng là Học sinh, Sinh viên và người có nhu cầu học trên cả nước
+    - Mục tiêu của dự án là để đáp ứng nhu cầu ôn thi chứng chỉ MOS và thực hiện sứ mệnh giúp 100.000 bạn trẻ Việt Nam có chứng chỉ MOS mà không mất chi phí
+    * Đặc biệt: Khi đăng kí thi MOS tại TinZ học viên sẽ được giảm lệ phí thi 50k/môn và 200k/3 môn thi
+    TinZ tự hào là đơn vị dạy MOS uy tín và là đối tác chính thức của IIG VIỆT NAM
+
+**BƯỚC 5: YÊU CẦU THÔNG TIN CÁ NHÂN ĐĂNG KÝ**
+*   **Agent nói:** Để hoàn tất đăng ký, mình cho admin xin các thông tin sau nhé: Họ và tên + Email + Sđt + tên trường + ngày/tháng/năm sinh + Số CCCD + Địa chỉ đang ở (Xã+Thành phố mới sáp nhập). Bạn có thể cung cấp thông tin theo cách tự nhiên nhất, mình sẽ tự động trích xuất nhé!
+*   **Khách hàng phản hồi (dự kiến):** (Cung cấp thông tin cá nhân)
+
+**BƯỚC 6: GIẢI THÍCH QUY ĐỊNH ĐẶT CỌC**
+*   **Agent nói:** Theo quy định của Trung tâm thì mình cọc mỗi môn 100k. Ví dụ, em học 3 môn sẽ cọc 300k. Tiền cọc sẽ được trừ thẳng vào lệ phí thi khi em đăng kí thi 3 môn em nhé. Ngoài ra em sẽ được nhận thêm ưu đãi giảm lệ phí thi 200k/3 môn khi đăng kí thi qua trung tâm em nhé.
+*   **Khách hàng phản hồi (dự kiến):** (Đồng ý hoặc hỏi thêm về việc đặt cọc)
+
+**BƯỚC 7: CUNG CẤP THÔNG TIN CHUYỂN KHOẢN**
+*   **Agent nói:** Ad gửi em thông tin chuyển khoản cọc nhé:
+    - STK: 1396888686
+    - Ngân hàng: NGÂN HÀNG VP BANk
+    - Chủ TK: CONG TY TNHH TIN HOC THE HE Z VA GIAO DUC
+    - Nội dung: CỌC + HỌ VÀ TÊN CÁ NHÂN + SĐT
+    Sau khi chuyển khoản thành công, bạn vui lòng nhấn xác nhận ở đây. Sau đó gửi bill chuyển khoản kèm nội dung "Họ và tên + Số điện thoại" về Page TinZ - Tin học MOS để trung tâm xác nhận tham gia học cho bạn nhé!
+*   **Khách hàng phản hồi (dự kiến):** (Thực hiện chuyển khoản và gửi bill)
+
+**BƯỚC 8: YÊU CẦU CHIA SẺ DỰ ÁN**
+*   **Agent nói:** Em share giúp ad dự án để ad hoàn thiện đăng kí học cho em nha.
+    Bài share và tag dưới bài viết này của Page: https://www.facebook.com/tinzcenter.tinhocmos/posts/pfbid02o2tas9TwtUrEEacT2qDT8L94Y7y8YBYUjkvMG4iPDudARnTQBeAqxyCUFG63nCjQl
+    - Share bài viết ở chế độ công khai "Share bằng nick thật trên Facebook( nick có tối thiểu 150 bạn bè) hoặc Threads mosfree.tinz"
+    - Tag 3-5 bạn bè dưới bài mở đơn của Page
+    Xong cap ảnh màn hình gửi ad 2 ảnh minh chứng để ad xác nhận giúp em nhé.
+    -> Lưu ý: Share bài đúng quy định: Share công khai, gắn hatag #hocmosfreecungtinz (Nhớ giữ không xoá bài share để được gửi mail và duyệt vào nhóm lớp)
+    Cảm ơn em đã tin tưởng và đồng hành cùng TinZ
+*   **Khách hàng phản hồi (dự kiến):** (Thực hiện chia sẻ và gửi ảnh minh chứng)
+
+**BƯỚC 9: XÁC NHẬN ĐĂNG KÝ HOÀN TẤT**
+*   **Agent nói:** Cảm ơn em. Trung tâm đã nhận được chuyển khoản của em rồi. Trước buổi học từ 2- 3 ngày em sẽ nhận được mail kèm link vào nhóm lớp. Mình lưu ý check kỹ các mục spam, quảng cáo nếu không thấy mail mình nhắn tin lại qua page để trung tâm hỗ trợ mình ngay nhé.

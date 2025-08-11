@@ -1,0 +1,8 @@
+CẤU HÌNH TOOL:
+- name: tên của chức năng
+- description: mô tả của chức năng
+- prompt: sử dụng thông tin này để hỏi khách hàng
+- expected_true_answer: điều kiện câu trả lời chính Xác
+- expected_false_answer: trường hợp câu trả lời sai và cách xử lý trường hợp khách hàng trả lời sai
+- save_value: giá trị cần lưu
+- valid_values: giá trị hợp lệ

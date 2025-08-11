@@ -1,0 +1,282 @@
+2025-07-03 10:10:59,493 - DataUpdater - INFO - --- Starting Data Processing Job ---
+2025-07-03 10:11:01,759 - DataUpdater - INFO - Successfully connected to Google Sheet: My_Tour_Data
+2025-07-03 10:11:02,227 - DataUpdater - INFO - Fetched 40 records from the Google Sheet.
+2025-07-03 10:11:02,229 - DataUpdater - INFO - Found 0 existing tour IDs in the database.
+2025-07-03 10:11:02,230 - DataUpdater - ERROR - Failed to insert new tour with ID T001: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,230 - DataUpdater - ERROR - Failed to insert new tour with ID T002: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,231 - DataUpdater - ERROR - Failed to insert new tour with ID T003: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,231 - DataUpdater - ERROR - Failed to insert new tour with ID T004: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,231 - DataUpdater - ERROR - Failed to insert new tour with ID T005: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,231 - DataUpdater - ERROR - Failed to insert new tour with ID T006: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,232 - DataUpdater - ERROR - Failed to insert new tour with ID T007: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,232 - DataUpdater - ERROR - Failed to insert new tour with ID T008: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,233 - DataUpdater - ERROR - Failed to insert new tour with ID T009: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,233 - DataUpdater - ERROR - Failed to insert new tour with ID T010: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,234 - DataUpdater - ERROR - Failed to insert new tour with ID PQ001: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,234 - DataUpdater - ERROR - Failed to insert new tour with ID PQ002: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,234 - DataUpdater - ERROR - Failed to insert new tour with ID PQ003: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,235 - DataUpdater - ERROR - Failed to insert new tour with ID PQ004: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,235 - DataUpdater - ERROR - Failed to insert new tour with ID PQ005: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,236 - DataUpdater - ERROR - Failed to insert new tour with ID PQ006: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,236 - DataUpdater - ERROR - Failed to insert new tour with ID PQ007: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,237 - DataUpdater - ERROR - Failed to insert new tour with ID PQ008: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,237 - DataUpdater - ERROR - Failed to insert new tour with ID PQ009: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,238 - DataUpdater - ERROR - Failed to insert new tour with ID PQ010: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,238 - DataUpdater - ERROR - Failed to insert new tour with ID PQ011: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,239 - DataUpdater - ERROR - Failed to insert new tour with ID PQ012: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,239 - DataUpdater - ERROR - Failed to insert new tour with ID PQ013: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,240 - DataUpdater - ERROR - Failed to insert new tour with ID PQ014: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,240 - DataUpdater - ERROR - Failed to insert new tour with ID PQ015: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,241 - DataUpdater - ERROR - Failed to insert new tour with ID PQ016: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,242 - DataUpdater - ERROR - Failed to insert new tour with ID PQ017: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,242 - DataUpdater - ERROR - Failed to insert new tour with ID PQ018: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,243 - DataUpdater - ERROR - Failed to insert new tour with ID PQ019: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,244 - DataUpdater - ERROR - Failed to insert new tour with ID PQ020: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,244 - DataUpdater - ERROR - Failed to insert new tour with ID PQ021: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,245 - DataUpdater - ERROR - Failed to insert new tour with ID PQ022: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,245 - DataUpdater - ERROR - Failed to insert new tour with ID PQ023: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,246 - DataUpdater - ERROR - Failed to insert new tour with ID PQ024: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,246 - DataUpdater - ERROR - Failed to insert new tour with ID PQ025: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,247 - DataUpdater - ERROR - Failed to insert new tour with ID PQ026: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,247 - DataUpdater - ERROR - Failed to insert new tour with ID PQ027: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,248 - DataUpdater - ERROR - Failed to insert new tour with ID PQ028: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,248 - DataUpdater - ERROR - Failed to insert new tour with ID PQ029: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,248 - DataUpdater - ERROR - Failed to insert new tour with ID PQ030: module 'pandas.io.json' has no attribute 'dumps'
+2025-07-03 10:11:02,250 - DataUpdater - INFO - Successfully added 0 new tours to the database.
+2025-07-03 10:11:02,250 - DataUpdater - INFO - Database connection closed.
+2025-07-03 10:11:02,251 - DataUpdater - INFO - --- Data Processing Job Finished ---
+2025-07-03 10:15:50,442 - DataUpdater - INFO - --- Starting Data Processing Job ---
+2025-07-03 10:15:52,380 - DataUpdater - INFO - Successfully connected to Google Sheet: My_Tour_Data
+2025-07-03 10:15:52,880 - DataUpdater - INFO - Fetched 40 records from the Google Sheet.
+2025-07-03 10:15:52,882 - DataUpdater - INFO - Found 0 existing tour IDs in the database.
+2025-07-03 10:15:52,902 - DataUpdater - INFO - Successfully added 40 new tours to the database.
+2025-07-03 10:15:52,902 - DataUpdater - INFO - Database connection closed.
+2025-07-03 10:15:52,902 - DataUpdater - INFO - --- Data Processing Job Finished ---
+2025-07-03 10:17:03,864 - DataUpdater - INFO - --- Starting Data Embedding Job ---
+2025-07-03 10:17:04,315 - DataUpdater - INFO - Found 40 tours to process.
+2025-07-03 10:17:05,935 - DataUpdater - INFO - Successfully updated embeddings for 40 tours.
+2025-07-03 10:17:05,935 - DataUpdater - INFO - Database connection closed.
+2025-07-03 10:17:05,936 - DataUpdater - INFO - --- Data Embedding Job Finished ---
+2025-07-03 10:40:48,599 - DataUpdater - INFO - --- Starting Tour Query Agent ---
+2025-07-03 10:40:53,265 - DataUpdater - INFO - User query: Hi
+2025-07-03 10:41:00,967 - DataUpdater - INFO - Detected intent: simple_chat
+2025-07-03 10:41:50,248 - DataUpdater - INFO - User query: I want to have a tour that costs less than 7 millions
+2025-07-03 10:41:50,849 - DataUpdater - INFO - Detected intent: direct_sql_query
+2025-07-03 10:41:52,026 - DataUpdater - INFO - Generated SQL: ```sql
+SELECT tour_name, destination, current_price, rating, description, (current_price / (rating / 10.0)) AS price_per_rate
+FROM tour
+WHERE current_price < 7000000
+ORDER BY price_per_rate
+LIMIT 5;
+```
+2025-07-03 10:41:52,027 - DataUpdater - ERROR - Failed to execute SQL query: ```sql
+SELECT tour_name, destination, current_price, rating, description, (current_price / (rating / 10.0)) AS price_per_rate
+FROM tour
+WHERE current_price < 7000000
+ORDER BY price_per_rate
+LIMIT 5;
+```
+Error: syntax error at or near "```"
+LINE 1: ```sql
+        ^
+
+2025-07-03 10:47:31,314 - DataUpdater - INFO - --- Starting Tour Query Agent ---
+2025-07-03 10:47:35,876 - DataUpdater - INFO - User query: Hi
+2025-07-03 10:47:38,190 - DataUpdater - INFO - Detected intent: simple_chat
+2025-07-03 10:47:58,330 - DataUpdater - INFO - User query: I want to have a tour that cost less than 5 millions
+2025-07-03 10:47:59,083 - DataUpdater - INFO - Detected intent: direct_sql_query
+2025-07-03 10:48:00,482 - DataUpdater - INFO - Generated SQL: SELECT tour_name, destination, current_price, rating, description, (current_price / (rating / 10.0)) AS price_per_rate
+FROM tour
+WHERE current_price < 5000000
+ORDER BY price_per_rate
+LIMIT 5;
+2025-07-03 10:48:00,486 - DataUpdater - INFO - Database connection closed.
+2025-07-03 10:48:00,486 - DataUpdater - INFO - --- Tour Query Agent Shut Down ---
+2025-07-03 10:50:40,924 - DataUpdater - INFO - --- Starting Tour Query Agent ---
+2025-07-03 10:50:44,668 - DataUpdater - INFO - User query: Hi
+2025-07-03 10:50:47,219 - DataUpdater - INFO - Detected intent: simple_chat
+2025-07-03 10:51:04,249 - DataUpdater - INFO - User query: I want to have a tour that costs less than 5 millions
+2025-07-03 10:51:05,345 - DataUpdater - INFO - Detected intent: direct_sql_query
+2025-07-03 10:51:07,181 - DataUpdater - INFO - Generated SQL: SELECT tour_name, destination, current_price, rating, description, (current_price / (rating / 10.0)) AS price_per_rate
+FROM tour
+WHERE current_price < 5000000
+ORDER BY price_per_rate
+LIMIT 5;
+2025-07-03 10:52:14,292 - DataUpdater - INFO - User query: Can you give me some recommedations about the tours that have best price per rating
+2025-07-03 10:52:23,670 - DataUpdater - INFO - Detected intent: direct_sql_query
+2025-07-03 10:52:24,778 - DataUpdater - INFO - Generated SQL: SELECT tour_name, destination, current_price, rating, description, (current_price / (rating / 10.0)) AS price_per_rate
+FROM tour
+ORDER BY price_per_rate
+LIMIT 5;
+2025-07-03 13:04:11,016 - DataUpdater - INFO - User query: quit
+2025-07-03 13:04:12,508 - DataUpdater - INFO - Detected intent: simple_chat
+2025-07-03 13:31:15,147 - DataUpdater - INFO - User query: & d:/Automation/Scripts/python.exe d:/Automation/Code/SQLData_Update/TourQueryAgent.py
+2025-07-03 13:31:15,977 - DataUpdater - INFO - Detected intent: direct_sql_query
+2025-07-03 13:31:16,929 - DataUpdater - INFO - Generated SQL: SELECT tour_name, destination, current_price, rating, description, (current_price / (rating / 10.0)) AS price_per_rate FROM tour ORDER BY price_per_rate LIMIT 5;
+2025-07-03 13:31:31,474 - DataUpdater - INFO - --- Starting Tour Query Agent ---
+2025-07-03 13:31:32,738 - DataUpdater - INFO - Database ready for logging.
+2025-07-03 13:31:37,113 - DataUpdater - INFO - User query: Hi
+2025-07-03 13:31:38,592 - DataUpdater - INFO - Detected intent: simple_chat
+2025-07-03 13:32:08,530 - DataUpdater - INFO - User query: I want to find a tour that cost less than 3 million
+2025-07-03 13:32:09,029 - DataUpdater - INFO - Detected intent: direct_sql_query
+2025-07-03 13:32:10,400 - DataUpdater - INFO - Generated SQL: SELECT tour_name, destination, current_price, rating, description, (current_price / (rating / 10.0)) AS "price_per_rate"
+FROM tour
+WHERE current_price < 3000000
+ORDER BY "price_per_rate"
+LIMIT 5;
+2025-07-03 13:32:41,792 - DataUpdater - INFO - User query: can you give me more information for sam son beach tour
+2025-07-03 13:32:43,191 - DataUpdater - INFO - Detected intent: vector_search
+2025-07-03 13:32:43,584 - DataUpdater - ERROR - Failed to perform vector search: operator does not exist: double precision[] <=> unknown
+LINE 4:                 ORDER BY embedding_vector <=> '[0.002136424,...
+                                                  ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+
+2025-07-03 13:32:43,584 - DataUpdater - ERROR - Please ensure the 'pgvector' extension is enabled in your PostgreSQL database.
+2025-07-03 13:32:43,585 - DataUpdater - ERROR - Error logging message: current transaction is aborted, commands ignored until end of transaction block
+
+2025-07-03 14:12:00,117 - DataUpdater - INFO - User query:  & d:/Automation/Scripts/python.exe d:/Automation/Code/SQLData_Update/DataProcess.py
+2025-07-03 14:12:01,564 - DataUpdater - INFO - Detected intent: simple_chat
+2025-07-03 14:12:09,466 - DataUpdater - INFO - --- Starting Data Processing Job ---
+2025-07-03 14:12:11,721 - DataUpdater - INFO - Successfully connected to Google Sheet: My_Tour_Data
+2025-07-03 14:12:12,028 - DataUpdater - INFO - Fetched 40 records from the Google Sheet.
+2025-07-03 14:12:12,031 - DataUpdater - INFO - Found 0 existing tour IDs in the database.
+2025-07-03 14:12:12,053 - DataUpdater - INFO - Successfully added 40 new tours to the database.
+2025-07-03 14:12:12,054 - DataUpdater - INFO - Database connection closed.
+2025-07-03 14:12:12,054 - DataUpdater - INFO - --- Data Processing Job Finished ---
+2025-07-03 14:12:43,313 - DataUpdater - INFO - --- Starting Data Embedding Job ---
+2025-07-03 14:12:43,885 - DataUpdater - INFO - Found 40 tours to process.
+2025-07-03 14:12:45,442 - DataUpdater - INFO - Successfully updated embeddings for 40 tours.
+2025-07-03 14:12:45,443 - DataUpdater - INFO - Database connection closed.
+2025-07-03 14:12:45,443 - DataUpdater - INFO - --- Data Embedding Job Finished ---
+2025-07-07 09:25:07,698 - DataUpdater - INFO - --- Starting Tour Query Agent ---
+2025-07-07 09:25:09,029 - DataUpdater - INFO - Database ready for logging.
+2025-07-07 09:27:54,526 - DataUpdater - INFO - User query: Hi
+2025-07-07 09:27:55,924 - DataUpdater - INFO - Detected intent: simple_chat
+2025-07-07 09:28:29,832 - DataUpdater - INFO - User query: I want to find some tours that cost less than 5 million
+2025-07-07 09:28:30,297 - DataUpdater - INFO - Detected intent: direct_sql_query
+2025-07-07 09:28:31,582 - DataUpdater - INFO - Generated SQL: SELECT tour_name, destination, current_price, rating, description, (current_price / (rating / 10.0)) AS price_per_rate
+FROM tour
+WHERE current_price < 5000000
+ORDER BY price_per_rate
+LIMIT 5;
+2025-07-07 12:14:21,922 - DataUpdater - INFO - --- Starting Tour Query Agent ---
+2025-07-07 12:14:22,328 - DataUpdater - INFO - Database ready for logging.
+2025-07-07 12:14:28,846 - DataUpdater - INFO - User query: Hi
+2025-07-07 12:14:30,271 - DataUpdater - INFO - Detected intent: simple_chat
+2025-07-07 12:14:47,258 - DataUpdater - INFO - User query: i want to find some tours that costs less than 5 millions
+2025-07-07 12:14:47,709 - DataUpdater - INFO - Detected intent: direct_sql_query
+2025-07-07 12:14:49,003 - DataUpdater - INFO - Generated SQL: SELECT tour_name, destination, current_price, rating, description, (current_price / (rating / 10.0)) AS price_per_rate
+FROM tour
+WHERE current_price < 5000000
+ORDER BY price_per_rate
+LIMIT 5;
+2025-07-07 12:15:11,443 - DataUpdater - INFO - User query: can you give me more information about that sam son tour
+2025-07-07 12:15:11,918 - DataUpdater - INFO - Detected intent: vector_search
+2025-07-07 12:15:12,712 - DataUpdater - ERROR - Failed to perform vector search: operator does not exist: double precision[] <=> unknown
+LINE 4:                 ORDER BY embedding_vector <=> '[-0.000193316...
+                                                  ^
+HINT:  No operator matches the given name and argument types. You might need to add explicit type casts.
+
+2025-07-07 12:15:12,712 - DataUpdater - ERROR - Please ensure the 'pgvector' extension is enabled in your PostgreSQL database.
+2025-07-07 12:15:12,714 - DataUpdater - ERROR - Error logging message: current transaction is aborted, commands ignored until end of transaction block
+
+2025-07-07 12:22:19,473 - DataUpdater - INFO - --- Starting Data Embedding Job ---
+2025-07-07 12:22:19,858 - DataUpdater - INFO - No tours found without embeddings. Exiting.
+2025-07-07 12:22:44,949 - DataUpdater - INFO - --- Starting Data Processing Job ---
+2025-07-07 12:22:47,121 - DataUpdater - INFO - Successfully connected to Google Sheet: My_Tour_Data
+2025-07-07 12:22:47,618 - DataUpdater - INFO - Fetched 40 records from the Google Sheet.
+2025-07-07 12:22:47,621 - DataUpdater - INFO - Found 40 existing tour IDs in the database.
+2025-07-07 12:22:47,624 - DataUpdater - INFO - Successfully added 0 new tours to the database.
+2025-07-07 12:22:47,624 - DataUpdater - INFO - Database connection closed.
+2025-07-07 12:22:47,625 - DataUpdater - INFO - --- Data Processing Job Finished ---
+2025-07-07 12:22:55,618 - DataUpdater - INFO - --- Starting Data Embedding Job ---
+2025-07-07 12:22:55,983 - DataUpdater - INFO - No tours found without embeddings. Exiting.
+2025-07-07 12:25:32,095 - DataUpdater - INFO - --- Starting Data Processing Job ---
+2025-07-07 12:25:33,668 - DataUpdater - INFO - Successfully connected to Google Sheet: My_Tour_Data
+2025-07-07 12:25:34,078 - DataUpdater - INFO - Fetched 40 records from the Google Sheet.
+2025-07-07 12:25:34,080 - DataUpdater - INFO - Found 40 existing tour IDs in the database.
+2025-07-07 12:25:34,082 - DataUpdater - INFO - Successfully added 0 new tours to the database.
+2025-07-07 12:25:34,083 - DataUpdater - INFO - Database connection closed.
+2025-07-07 12:25:34,083 - DataUpdater - INFO - --- Data Processing Job Finished ---
+2025-07-07 12:25:50,338 - DataUpdater - INFO - --- Starting Data Processing Job ---
+2025-07-07 12:25:51,931 - DataUpdater - INFO - Successfully connected to Google Sheet: My_Tour_Data
+2025-07-07 12:25:52,343 - DataUpdater - INFO - Fetched 40 records from the Google Sheet.
+2025-07-07 12:25:52,345 - DataUpdater - INFO - Found 40 existing tour IDs in the database.
+2025-07-07 12:25:52,348 - DataUpdater - INFO - Successfully added 0 new tours to the database.
+2025-07-07 12:25:52,349 - DataUpdater - INFO - Database connection closed.
+2025-07-07 12:25:52,349 - DataUpdater - INFO - --- Data Processing Job Finished ---
+2025-07-07 12:26:10,535 - DataUpdater - INFO - --- Starting Data Processing Job ---
+2025-07-07 12:26:12,078 - DataUpdater - INFO - Successfully connected to Google Sheet: My_Tour_Data
+2025-07-07 12:26:12,387 - DataUpdater - INFO - Fetched 40 records from the Google Sheet.
+2025-07-07 12:26:12,389 - DataUpdater - INFO - Found 0 existing tour IDs in the database.
+2025-07-07 12:26:12,411 - DataUpdater - INFO - Successfully added 40 new tours to the database.
+2025-07-07 12:26:12,411 - DataUpdater - INFO - Database connection closed.
+2025-07-07 12:26:12,412 - DataUpdater - INFO - --- Data Processing Job Finished ---
+2025-07-07 12:26:19,986 - DataUpdater - INFO - --- Starting Data Embedding Job ---
+2025-07-07 12:26:21,306 - DataUpdater - INFO - Found 40 tours to process.
+2025-07-07 12:26:22,845 - DataUpdater - INFO - Successfully updated embeddings for 40 tours.
+2025-07-07 12:26:22,845 - DataUpdater - INFO - Database connection closed.
+2025-07-07 12:26:22,846 - DataUpdater - INFO - --- Data Embedding Job Finished ---
+2025-07-07 12:26:31,480 - DataUpdater - INFO - --- Starting Tour Query Agent ---
+2025-07-07 12:26:31,836 - DataUpdater - INFO - Database ready for logging.
+2025-07-07 12:26:37,087 - DataUpdater - INFO - User query: Hi
+2025-07-07 12:26:38,492 - DataUpdater - INFO - Detected intent: simple_chat
+2025-07-07 12:26:59,223 - DataUpdater - INFO - User query: i want to find some tours that costs less than 7 millions
+2025-07-07 12:26:59,677 - DataUpdater - INFO - Detected intent: direct_sql_query
+2025-07-07 12:27:00,993 - DataUpdater - INFO - Generated SQL: SELECT tour_name, destination, current_price, rating, description, (current_price / (rating / 10.0)) AS price_per_rate
+FROM tour
+WHERE current_price < 7000000
+ORDER BY price_per_rate
+LIMIT 5;
+2025-07-07 12:27:27,594 - DataUpdater - INFO - User query: can you give me more informaiton about the vung tau beach tour
+2025-07-07 12:27:28,093 - DataUpdater - INFO - Detected intent: vector_search
+2025-07-07 12:27:52,567 - DataUpdater - INFO - Database connection closed.
+2025-07-07 12:27:52,567 - DataUpdater - INFO - --- Tour Query Agent Shut Down ---
+2025-07-10 10:13:20,510 - DataUpdater - INFO - --- Starting Tour Query Agent ---
+2025-07-10 10:13:20,511 - DataUpdater - ERROR - Failed to configure Ollama: configure() got an unexpected keyword argument 'ollama_url'
+2025-07-10 10:24:31,370 - DataUpdater - INFO - --- Starting Tour Query Agent ---
+2025-07-10 10:24:38,136 - DataUpdater - INFO - Using Ollama for generation and Gemini for embeddings.
+2025-07-10 10:24:38,195 - DataUpdater - INFO - Database ready for logging.
+2025-07-10 10:24:47,298 - DataUpdater - INFO - User query: Xin chào
+2025-07-10 10:24:52,485 - DataUpdater - INFO - Detected intent: simple_chat
+2025-07-10 10:25:29,941 - DataUpdater - INFO - User query: Hi, i want to find a tour that costs less than 7 millions 
+2025-07-10 10:25:32,699 - DataUpdater - INFO - Detected intent: direct_sql_query
+2025-07-10 10:25:36,317 - DataUpdater - INFO - Generated SQL: SELECT
+  tour_name,
+  destination,
+  current_price,
+  rating,
+  description
+FROM tour
+WHERE
+  current_price < 7000000
+LIMIT 5;
+2025-07-10 10:28:04,907 - DataUpdater - INFO - User query: Can you give me more informations about the sam son tour you mentioned
+2025-07-10 10:30:53,676 - DataUpdater - INFO - --- Starting Tour Query Agent ---
+2025-07-10 10:30:59,449 - DataUpdater - INFO - Using Ollama for generation and Gemini for embeddings.
+2025-07-10 10:30:59,590 - DataUpdater - INFO - Database ready for logging.
+2025-07-10 10:31:12,614 - DataUpdater - INFO - User query: Hi
+2025-07-10 10:31:15,148 - DataUpdater - INFO - Detected intent: simple_chat
+2025-07-10 10:33:39,952 - DataUpdater - INFO - User query: can you find me a tour that have the best price per rating
+2025-07-10 10:35:49,972 - DataUpdater - INFO - --- Starting Tour Query Agent ---
+2025-07-10 10:35:52,866 - DataUpdater - INFO - Using Ollama for generation and Gemini for embeddings.
+2025-07-10 10:35:53,014 - DataUpdater - INFO - Database ready for logging.
+2025-07-10 10:36:03,655 - DataUpdater - INFO - User query: Hi, can you help me find some tour
+2025-07-10 10:40:12,427 - DataUpdater - INFO - --- Starting Tour Query Agent ---
+2025-07-10 10:40:14,483 - DataUpdater - INFO - Using Gemini models for generation and embedding.
+2025-07-10 10:40:14,524 - DataUpdater - INFO - Database ready for logging.
+2025-07-10 10:40:27,961 - DataUpdater - INFO - User query: Hi, can you help me find some tour
+2025-07-10 10:40:28,810 - DataUpdater - INFO - Detected intent: simple_chat
+2025-07-10 10:41:27,424 - DataUpdater - INFO - User query: I want to find some tour that have the best price per rating
+2025-07-10 10:41:29,207 - DataUpdater - INFO - Detected intent: direct_sql_query
+2025-07-10 10:41:31,291 - DataUpdater - INFO - Generated SQL: SELECT tour_name, destination, current_price, rating, description, (current_price / (rating / 10.0)) AS price_per_rate
+FROM tour
+ORDER BY price_per_rate
+LIMIT 5;
+2025-07-31 16:41:17,448 - DataUpdater - INFO - --- Starting Data Processing Job ---
+2025-07-31 16:41:19,383 - DataUpdater - INFO - Successfully connected to Google Sheet: My_Tour_Data
+2025-07-31 16:41:19,780 - DataUpdater - INFO - Fetched 40 records from the Google Sheet.
+2025-07-31 16:41:19,798 - DataUpdater - INFO - Found 40 existing tour IDs in the database.
+2025-07-31 16:41:19,812 - DataUpdater - INFO - Successfully added 0 new tours to the database.
+2025-07-31 16:41:19,813 - DataUpdater - INFO - Database connection closed.
+2025-07-31 16:41:19,813 - DataUpdater - INFO - --- Data Processing Job Finished ---
